@@ -1,0 +1,114 @@
+# ─────────────────────────────
+# Node / npm / Yarn / pnpm
+# ─────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ─────────────────────────────
+# Build / saída de compilação
+# ─────────────────────────────
+dist/
+build/
+lib/
+out/
+
+# Se você compilar TS para dentro de uma pasta específica:
+# ex.: "rootDir": "src", "outDir": "build"
+# ajuste conforme o seu tsconfig
+
+# ─────────────────────────────
+# TypeScript
+# ─────────────────────────────
+*.tsbuildinfo
+
+# Se você gera declarações em separado:
+# *.d.ts
+# *.d.ts.map
+
+# ─────────────────────────────
+# Jest
+# ─────────────────────────────
+coverage/
+.jest/
+jest.config.js.map
+jest.config.cjs.map
+jest.config.mjs.map
+
+# Snapshots (opcional ignorar; normalmente devem ser versionados)
+# __snapshots__/
+
+# ─────────────────────────────
+# Logs gerais
+# ─────────────────────────────
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ─────────────────────────────
+# Sistema operacional / IDE
+# ─────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# WebStorm / IntelliJ
+.idea/
+
+# Outros editores
+*.swp
+*.swo
+
+# ─────────────────────────────
+# Ambiente / configs sensíveis
+# ─────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─────────────────────────────
+# Ferramentas diversas
+# ─────────────────────────────
+.nyc_output/
+.eslintcache
+.stylelintcache
+.cache/
+.tmp/
+temp/
+tmp/
+
+# Storybook, caso use
+.storybook-out/
+storybook-static/
+
+# Prisma (se usar)
+.prisma/
+
+# Docker
+docker-data/
